@@ -29,6 +29,16 @@ The project uses the Credit Card Fraud Detection dataset, which contains anonymi
 2. Recall
 3. F1-Score
 4. Confusion Matrix
+# Comparison Table
+For logistic regression-
+fraud recall = 0.67  fraud precision = 0.89  fraud F1 score = 0.76
+For Random forest-
+fraud recall = 0.78  fraud precision = 0.94  Fraud F1 score = 0.85
+For RF + SMOTE-
+fraud recall = 0.85  fraud precision = 0.89  Fraud F1 score = 0.87
+For RF + Balanced-
+fraud recall = 0.79  fraud precision = 0.97  fraud F1 score = 0.86
+So, the winner is RF + SMOTE with f1 score of 0.87
 # Key Findings
 1. The dataset was highly imbalanced.
 2. SMOTE helped improve fraud detection performance.
